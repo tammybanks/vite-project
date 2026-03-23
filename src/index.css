@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --navy-900: #071a3d;
+  --navy-800: #0b224d;
+  --navy-700: #102b5c;
+  --ivory-100: #fbfaf6;
+  --ivory-200: #f3f1ea;
+  --ivory-300: #e7e2d7;
+  --ink-900: #0f1728;
+  --ink-700: #24324a;
+  --text-on-dark: #f7f5ef;
+  --text-muted-dark: #cfd7e6;
+  --gold-muted: #d8bf7a;
+  --green-deep: #0b6b5b;
+
+  color: var(--text-on-dark);
+  background: var(--navy-900);
+  font-family: 'Inter', 'Source Sans 3', Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, #071a3d 0%, #0b224d 22%, #102b5c 42%, #f3f1ea 100%);
+  color: var(--text-on-dark);
+  font-family: 'Inter', 'Source Sans 3', Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(216, 191, 122, 0.28);
+  color: var(--navy-900);
+}
